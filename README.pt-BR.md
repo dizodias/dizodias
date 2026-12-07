@@ -8,8 +8,8 @@ Construo produtos de ponta a ponta: CRMs, ERPs e plataformas SaaS, apps em React
 
 ## Agora
 
-- **[Bom Demais](https://bomdemais.app.br)** · Cofundador e líder de frontend (2026–). Marketplace que vende com desconto os alimentos excedentes de lojas locais. Cuido dos apps iOS/Android, do painel das lojas, do site e da marca.
-- **SISPE** · CTO e desenvolvedor full stack (2024–2026). Liderei a engenharia de uma empresa de educação e construí as plataformas de ERP, CRM e LMS (repositórios privados).
+- **[Bom Demais](https://bomdemais.app.br)** · Desenvolvedor frontend (2026–). Marketplace que vende com desconto os alimentos excedentes de lojas locais. Desenvolvo o frontend dos apps iOS/Android, do painel das lojas e do site.
+- **[SISPE](https://www.sispe.com.br)** · CTO e desenvolvedor full stack (2024–2026). Liderei a engenharia de uma empresa de educação e construí as plataformas de ERP, CRM e LMS (repositórios privados).
 
 ## Projetos em destaque
 
@@ -33,6 +33,6 @@ Construo produtos de ponta a ponta: CRMs, ERPs e plataformas SaaS, apps em React
 
 ## Vamos trabalhar juntos
 
-Disponível para **projetos remotos como freelancer ou PJ**: frontend, apps em React Native/Expo, produto full stack (CRM, ERP, SaaS) e UI/UX com implementação. Trabalho em português, inglês e espanhol, no horário de Brasília (UTC−3).
+Disponível para **projetos remotos como freelancer ou PJ**: frontend, apps em React Native/Expo, produto full stack (CRM, ERP, SaaS) e UI/UX com implementação. Trabalho em português e inglês, no horário de Brasília (UTC−3).
 
 [dizodias.com](https://dizodias.com) · [LinkedIn](https://www.linkedin.com/in/dizodias) · [dizodias@gmail.com](mailto:dizodias@gmail.com)

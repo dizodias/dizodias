@@ -8,8 +8,8 @@ I build products end to end: CRMs, ERPs and SaaS platforms, React Native apps pu
 
 ## Now
 
-- **[Bom Demais](https://bomdemais.app.br)** · Co-founder & frontend lead (2026–). A marketplace that sells surplus food from local stores at a discount. I own the iOS/Android apps, the store panel, the website and the brand.
-- **SISPE** · CTO & full-stack developer (2024–2026). Led engineering for an education company and built its ERP, CRM and LMS platforms (private repositories).
+- **[Bom Demais](https://bomdemais.app.br)** · Frontend developer (2026–). A marketplace that sells surplus food from local stores at a discount. I build the frontend of the iOS/Android apps, the store panel and the website.
+- **[SISPE](https://www.sispe.com.br)** · CTO & full-stack developer (2024–2026). Led engineering for an education company and built its ERP, CRM and LMS platforms (private repositories).
 
 ## Featured projects
 
@@ -33,6 +33,6 @@ I build products end to end: CRMs, ERPs and SaaS platforms, React Native apps pu
 
 ## Work with me
 
-Open to **remote freelance and contract projects**: frontend, React Native/Expo apps, full-stack product work (CRM, ERP, SaaS) and UI/UX with implementation. I work in English, Portuguese and Spanish, on Brasília time (UTC−3).
+Open to **remote freelance and contract projects**: frontend, React Native/Expo apps, full-stack product work (CRM, ERP, SaaS) and UI/UX with implementation. I work in English and Portuguese, on Brasília time (UTC−3).
 
 [dizodias.com](https://dizodias.com) · [LinkedIn](https://www.linkedin.com/in/dizodias) · [dizodias@gmail.com](mailto:dizodias@gmail.com)
